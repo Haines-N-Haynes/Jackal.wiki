@@ -1,5 +1,5 @@
 This CFG generates the language of the GCL.
-
+```
 <guarded command> ::= <guard> → <guarded list>
 <guard> ::= <boolean expression>
 <guarded list> ::= <statement> {; <statement>}
@@ -43,3 +43,4 @@ This CFG generates the language of the GCL.
 
 <assignment>	::= <identifier> <inner_ass> <expression>
 <inner_ass>		::= " , " <identifier> <inner_ass> <expression> " , " | " := "
+```
