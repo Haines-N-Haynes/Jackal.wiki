@@ -1,0 +1,15 @@
+(Emp)   
+$\mathrm{PT}_{\oplus} ~ e ~ [ ~ ] ~ = ~ (e, [ ~ ])$  
+
+(Nil)    
+$\mathrm{PT}_{\oplus} ~ \mathrm{Nil} ~ (a:ts) = \mathrm{PT}_{\oplus} ~ a ~ ts $  
+
+($\oplus \leq \otimes $)  
+$\mathrm{PT}_{\oplus} ~ e ~ (\otimes:ts) = \mathrm{PT}_{\oplus} ~ (e - \otimes - pt) ~ ts' $  
+
+where $(pt, ts') = \mathrm{PT}_{\otimes} ~ \mathrm{Nil} ~ ts$, $\oplus \leq \otimes $
+
+($\otimes > \oplus $) 
+$\mathrm{PT}_{\otimes } ~ e ~ (\oplus :ts) = (e, \oplus : ts) $
+
+where $\otimes > \oplus $
