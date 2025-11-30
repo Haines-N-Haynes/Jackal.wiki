@@ -1,3 +1,13 @@
+We consider a parse tree generator that transforms a list of tokens into an expression tree, where nodes are operators and leaves are identifiers
+$\mathrm{PT} ~ :: ~ [\mathrm{Token}] ~ \rightarrow ~ \mathrm{Expr}$
+
+At the intermediate stage, we need to be aware of the current precedence level (shown as the corresponding operator), the tree generated up to this point and the remaining tokens. For reasons.
+
+Anyway, Nil is the empty tree.
+
+$\mathrm{PT} ~ ts = fst ~ \$ ~ \mathrm{PT}_{()} ~ \mathrm{Nil} ~ ts ~ $
+
+
 (Emp)   
 $\mathrm{PT}_{\oplus} ~ e ~ [ ~ ] ~ = ~ (e, [ ~ ])$  
 
